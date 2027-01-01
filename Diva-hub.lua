@@ -1,1 +1,356 @@
-return(function(...)local I={"UVf0fMjlV";"UNs1ix7o=";"$nZ#\"#_Z,2q\\C";"UA5hKosL=";"US0s98S==";"$Jg]B\'","UZItg";"$BG0J\\B,1;PLthTH","$!**soD-[","$$O\\)I";"UhOqnpS==";"UTajabGpyzq6ly6PUEn0TiS==";"$TDLK\"WhVn*dA@a2AF-![","$57/F:","$ct7^=Gkp_";"$7r";"U2GR4","UZl4S";"$Jfo@","$\"6K;F)C2";"UNGeK";"UOIUV";"UBjVaN07OOsCN";"$4Q$q","U1oP3B6==","U7Gj1bRYZ8uc=","Ugvtdjs/zTUqs";"$?=3+n_<#I873C7";"UUZTuTJAEJMUuOPVvSZwL8Q6=";"UJTushujJmDh=","UnC3c","$Oj@82n-7d@";"U0p2afkJ25viT";"UQl4WEHLv3y1M6En7mhcR8gz=","$+eD87huKih=H.";"U4o4ke73gkXDf5i5OqBJ5NYGaeP/Yn6==";"$!64c";"Ut4KXF4blwGPFy7V74QhOY8Jkk2==","$?Vr\'7ESGH?L,1>m>pN[2lM";"UH1ZDIF2S";"UKjaaEfV5zom6";"UoG2kJcq/","$[0BhB?<";"$d4/*","UyfaI3rBXCYLGv2==";"U2YRV1vTk2ktmxN2F";"UvS==","UnjeSIZy9rOvhRi2bZes/";"UViaB+30suCVh7rV1ghwNVj5JolKerl==","U2uN5V140k4Xy","$3n)_@Zmo%";"$^XXI_","UqsYPWQr=";"$gW/5ON/.skJY:r";"Ul69NW6==","UoEfNX2==";"$4Rjt6fugf","$p#cT.)?(i#S1j$s`\"GN4","UIUW9";"$&S9crU^\'O\"e=!k*lP!liGD","$:+!@G(B@";"U5CFG";"UYrba","$Xo2&T!O`Yb","UXY09xZWn";"UoIMP+JADIfx=";"$1427aWO4cE8Lti;FTBPK`>","UOLDz";"UnIMs";"$X?0-:/0","Ubtdut7rTPj3h512Bstz=";"UcMETqGLy","$U1!iY&=I,toT<";"$(LV2tN8kt";"UW6r=","Ue/pSnS==","U37DWKP/QEDgC","$2Zh&8sd#iI&XMo^","$";"$uR)D@O=U6m_&j1Es>","$G)nGc34ep7";"$711a";"UEJk9","UG8FbDvJ7aTc=","$p4k5";"Uu+d8C2==";"U8YuC","UiAfj";"$f%Qp";"$7eT!","$gD8VM<dS#";"ULml1CzrhaS==","UySDe";"$&^HaWZ%gchRF#aP","$fVj+";"$sHh+ACr,Oq","$dHH20\\q";"UswVGP8LFTl==";"$iaN4";"UbCXxjpJMEYCnn3jJakNWkJl=";"$Lg";"$KYh";"UODSLVl==","Usd91qtr=","$:1ntKgQ5,EK)";"UjMdgxmK+5Q8oyyE5fOF+","URFReS8+0H76=";"$%ODLpMe\"C";"$`;mZgP<oW&/4Q","$??;.G$7=B/e?V:HYq$Wk_W";"UZ9sW","$(KUH7W+Du&_\\?p\'En>15";"$aTI2+B\"XU","$[(TM>","$_3_I5VY28brYVT\\.YSu)","U2vox","$2sh*g";"U+r0NF2==","UuK74mSeS","UFklSbl==";"UF6xdFk+rmAG=";"Uda05NYl=","$A;</hW7;G\\Mp","$X,`hS,nsf%","U+nLS2mzWq7EL";"UcQMSWCRtL2==";"$^Gp(MdM$W2pX9)Rpl0","UZkrKWbfTKO5X6ajnHpuBahe=","UQF2=","U22==","$fJD(gj,Jnb","$JiIF:mM=%","$=9q&_";"$UCMcV2#*<7#H+Z8df\\FUk]!:RL8H","UciMV","U+uyeCUkkFgV2Sl==","U/kzhGGOF3sh=","UVGa4nKk5","$.DY7";"$F0a.us6PR";"$;s%U/9u","$,rL";"$UfcPnHRWPL","UvKZ2";"$0c[LC";"$iq<q3Cn\"=37R]K-5U5Sk";"$c`7=/\'A?V","$jIfcp";"UMUBOFPGjvk0s","Ud2==";"UN1NlEs2=";"$N&eS(WWtBou)M";"$)^-Z&?h[U=;EBnG)#T;r";"UpwKr88vW3Tc6";"$\\6l,";"$-hcIg+p%A","U/yV+","UDP2Cgw2=";"UeFjd4KZD","$#]:\"cVhbUl";"$BJaE+","UDwVvU4sB34o=","Uof9Qql==","UvCG36lBVnl==","$L<7$Kmt[-@";"UpK7HsDYqjfo=";"$ffEE";"$QS9>";"$i,lYXUeSc","UkBFDabx=","$@,Y\\:P(U,*","$%5f[<q4g6","UihEsB2==","UYcNIq97GIoh6","UhGPm";"UU4hW53gU3u0ImrAK/O7ln2==";"$_&Un--)";"$rH6=t(;6e","$lD\\QSl^pc","$0/VDZ@p#IqWR","UzS==";"UtYkm5DCWfnL=";"$+?J^`";"$#YXm6";"U+HDw","UmqvTxKWpn+Cx","$Kh+Sq@t!%$3W/e]";"Ur5DRZ2==";"$\'&l`7";"UDOgE","UB9rD";"UkcvS","$i&YWRu1MLE_W\\";"UBo/KnqU/EEG=","U5X3J5fGpSdqZBJW/vKzbn6==";"Uc0R8","$&</\';iKMd]1:8XpHe0V3","$/11E";"$TAXY/\'\"7HN\'VFO&>`";"U+PnqCLwb";"Um2==";"UmDUQC0z=","$$!-`2o;%`I0W";"$hM-1mKSU\\","$eNVUuiU<R6","$K5\"+2`6","$O:N\\8","$H=>s6CUuccn\\0B`S\'S9^";"U16Z0","UwdKW9U/q";"$5.OsdN#$","UnwYua1HF","UKDHpAzG=","USKS=","U/zJ+cu9t";"$fi5j","UQKt3PqF8aIJfE3LFPy5kltpGw41fGl==","$&Ee#$:S/_","UdvAEq1eCh6==","UwcsGMaCg";"U3LKNX6==","U6KNWkWvQqq2=","Ud1aG56==";"$-$hqR;DX(","UzS7i3OG=","$\'KW0>B.Tt%";"U1E9mMhS=","$\'1\'tgY6\'o$gD";"Une9m";"$+q","Un6eJil==","UD6k8IjgKxJQ1YXP2","UMAIjV3kiTrD8","$*&T\"oLE959-5ki)XS";"UifRTppVn0p2=","$tu","UPr813nFF8HTU8Gnh";"UMCdB","$o6qTct0U","U6m18vl==","$,iS?j5\'+b7:&<&M";"UnzmcGxvoh4G=";"$5e5_9-kYUe";"Uqpx=";"U+Dym8bsU1Ox0HQT6ZjFoiS==";"$P$pj(Gp@/H";"Uq567Ijbt","UTt5wn9z=","ULBqUt7tINd6=","$\\)Fr","U7jz4WhUox2l=";"$Dih(";"UgAHBp5R246==";"U2pBc+j0Lroc9kvQv43IL7I0mLb8l","UulRJ","$9$84!h>l5+I>","UfDZXCZqpjqqzKBW29AzJD5gBsUPxZ6==","$Gb@GU;`QY^`H]S2","UxouSaALQ9xRa0QIJHGz=","UpFIg2Sr=","$e^:b/","$3u[#_M0`","$@6tH","$*1FpG";"UqD9fTOHcHlc=","$t(Hj";"UhYo6I+OFj2c=","$_`\"KE";"Uxa8cVMeJ";"$*;jn]","$5A#=";"$\"KYc8B-","$)t<u-<NW0","UJw6g","Ulr6WhV47Tl==","$EOV_60614&V<Q<S+l<","U6Bvu","UEGBDlnvbjVXe","UhYA1jS==";"U6JZK";"ULXT8SqPq5K70OSYNcM7n";"UMVVidL1iCu6J";"UC7s94F0Dn6==","$lGr0I";"$Y*b%B";"$Rm/>7R9f";"$t$A8";"$\"@D\'Q9q)Y","UTiOJYGnvgdo=";"$GL[E&S<[o","$/Qs<,@X2l,","UcgbEMrZQarl=","$Wm-3sAFZOe";"$,;V\\4Pa))(","UliZl7tmnnS==";"$&K)Nk%p#@(K&75sPd\"m\'r$","UiSNIHe4SbKHk+uv=","$d)","Uxw2HebIgu+t/";"$!Dkpgp<1)","$5I\"&gUkQ0\"R6";"ULjRp";"UMAJRMl==";"UergN";"UmNFhTS==","$+D*8\'aD[cVE$a";"UsEHJUkDgYWq3GSNQwxU4w6==","UHYauPpr=","UO5j3UEKfEohar2m5LUe10rL26cJZirj5ZZ2TgW7QddfW","UyUECVG2gI6==","UrybQ/hWt/bGEPtKruS==";"U8ZiQyyuxYxYeXZIQmaTY5vV=";"UsXr0yIV5yCz5z2r/NGon5l==";"$KeT,Pd@d&&jYSLSS8";"$S)!M_^H0";"$ha9r","$,=:i";"$$U0rn";"U8nLllqIGAtUhTL5aJ3r=";"Ubly5T2==";"UcMCae2==","$%!,sf50","U8TPL","$Rh4kLGGcZ","UZrKQRAn8","U9CjV6KTbehd6wwmVwuW3+I/vm7BnfS==","$>UE)-\\G@-n/0","$kSHeU\\7hK";"$r:9%j";"$Lo?#?jZ4=]","UJ3c/OAg1Ll4Nk3CfJNi7+HtiIUp1fnse","$oc$It+%ea@","$0iO3nh1%,[)m:cBUc+","$<YP3#","UoVPK","$9Y\">DX]CGA:OVk9#.]";"UOFTRUGD//PNkG2==";"UvEMSY9/3ol==";"$a\\T>diT/=[";"$n81kLW??f\'/)E`V)D\'";"$@ccN";"U52OmGmYt";"UOKoigcmy","Un66=","UaLvY";"$nEt1","UPAc3hevR","$Wdh)","$#AEs#HP`;L7&]","UYe6UE5cv7xe=";"Uxyi452==","$5I&0";"$!LSFSg4\'YI=N","UMRKyLsFC3400dS==","ULH/VurNje3R=","UMDscM9eZy6v=","$h(IRT-;7(s=P","$T^D1Y";"U1i9n7WPY0rl=";"$tcM$gdJ;r^QtP\"E";"Uqlkp","$ej#g!mr)56T>neX#\"sCJ";"$fCM6","ULB2tyS==","$W@mq","UDHrSt2==";"UaE2=";"UWkOSdpNu6eExK/A+LhJ4ZRG=","UG10fNbthfde=","UJ0ePD8eaoS==","UjDiqL8fhsMl=";"Ub6oAUxrRvwrVSBKCH8EgtSV9XtjCB2==";"UGgPkJ80LtqTNejNM8wc=";"UKajSlFvytS+hXTPsfE6apch=","$tB9#","Upk3lelqm";"U1RpOYDh1","$IkQR9Z3D0fht2)";"UvQx16S==";"$Z8T(r315%","UjY4D";"Ujt4YdjSdx6==";"UY6ofz6==";"Ux+2EuFWH92==";"UodzKObCas2==","U0L7X9hTy0RyS6KL2Ih/6Ger=","$9W\'";"UjbiMXLv=";"Uc1FbaQd51Dz=";"$IU#J3D%SP2";"Upv6TeNT8";"$m$*_gIe+";"Um+4M","$^hCf","$\\T@s:Nn";"$MY*qeq?o","UMxGE","Um5GnoVqOC4x=","$0B+i\'","$a=L?";"$<u@.%7$\\","$[o0Qt0[4q","UPok+w2JWV1lNhYX2Lc2=";"U7u2XyHlQBov=","$JlUQpfuYT,]WO96(BiV+";"$OCTH","$G4]Qe:,[dtI>S4\"8ic5&/D","$,du$o*QAB";"UE1iZ+44sjfv=","UI9V6ehOezwMi","$&s;;GS:","UDFAyb1/Q1arW";"$N9b]l^I#B\\O;N!<`jh";"$Ch=4";"UWhJa7lfN6dl=","UJ0EXlct1nTh2JByuD8v=";"UkLUoBrkkxl==";"$\"DT:","$5Onmbl?od","UeSCPY2==","UXfJh3l==";"U5jRmsl==";"$*QKkT8:kt<m`","UC8L7p2==";"$dhm2s";"Uel==","UKzz2kl==","UEuuK/2==","$S<sUZDq1KBe#,","U7W2R","U9tz/xnz=";"$Zr\\,e?b,6`d)","U4YnJF5PNT2==";"UAgWyOX6=","U73PYXf2i","UJfLXRAJuzyl=";"UbG3L","$WQ>\"%<PIP#*F#i","$09_@+j#.*-";"$N1=T";"UrIuVLTG0ZHCJa6==","$oPk2KrH";"Uzsy5Im+0";"Uqguqm34H","UpsJxoL67c0l=";"$[G]V","UPnjdGj21yGhGkCuk";"$EJmoo;p/","U5M5sVS==","UT0Hw","$VM)5hkhN;\'";"UEG6kg2==";"UKs/lEm4vFoR=";"$0\'3Y0k,),3Jg-Ir&eUN^";"$F,$oe9;!sL5UV,";"UQ+3n","$j:*Y)D@I)48M#qjs3@Y7gT??,*9V";"UHbpvgYWXw2==","UOI6e1kDmN/aBvr380Jh8k6==";"Ue9h=";"UlosHSk7N01Cr";"$.]&HmTN-4B+a?r%kbf","$<e\'(7!FKgj5m","UIsUDvfHziZ6b";"UY/hMlmpPx6==";"Ugqq5DpnhQBnJNY4JJz1ozrL=","$/:qQ%]3@nPJ0";"$tV$6[9k?","$nYt.F=19\"bed","UG71oTRmLF2==";"UlZk/8L6Wtttd";"$P)YThU%%5@";"$Bhg6<9OKBrer8F";"$;8m";"UVt4C/U1yzaJE9ILS1ygYll==";"$-O+&<:`q_G";"$+][S","UEb25","$Xn3Yrhc-)J";"U5/CK","$/7U.";"Usd5hPS==","$<Ik2";"$>?/0_ILBW","UCY/L","$r0@*";"UM2==","$)9J\'E,7[?M","$1I\"c";"Ut1Ly8Czg","U7Nc=";"$7/An&s/_I!kL;p29mpCc";"U6VV=","UyMgL","UuHHN3l==","$YYm6f80!","$Guo5a";"$\"CJ<YQ<";"$7.)O";"UGk3of1BFfsf3pjz=","$M:W9i[gHi6";"UWneVgz/Al2==";"$PVJdo\'n#","UucTQ","$E=^>:!o[Sb","$YSXDg?5p81]S","$_/V<\\C64q7";"$,k9j5:T>7TfZ<Wlr;#+);SEVtg\"@";"$9[X*";"$7.","UrFot";"UjhISM/7UZRc/g49P","$%[IDblJE&s","UOkDW66==","UnCjdm6==","$jWq#APFaY:2>6Mc+M(","UKDgwQypZr6==","$FagFM5s0cEQ?-;#AOFbi";"$e4!b#nsY";"UbyFcDqz=";"$ZDtLo3Wqc/q.6#8J:LUarH","$&P\'iUI#E\'JMua86EfD)%";"U6/iK","$7D>lf\'Qm","U/4T4Leen";"$*j^%1>2^nNst@\']7.X`";"U2wZ+uOverOZt","$U`f=;haR>";"UrqHO";"$-_\'d","$-Em7-+i\"/W)`^s,o(HspB-","$Mkfoc%C";"$ac2X";"UWSv8iUR=","$U>1Te-6[`";"$2Ub0.@^dG7aem6&1fKVN";"U9PQHVYwJ1XBo";"$rVo#qLYc<Q=p-d";"$+>b.BI`B1h96?B4?)@";"$?uJcp.0DPoCpV9R3[a","$NG<&u";"UbXnYyuG=","$piuQ";"$85qZOT]ZNj]Takg@kuPlHM";"$KaSu";"$II!I";"$27)fEMtc","Upt9L","$I9Q";"$K0sk";"$&mrR";"UN2==";"$/F&fl^i>jo","$JnFt(J@;Qn:NSL7s16Q21d";"U8cL=";"Ue6GQjNxy1nDgol==","$\'i>lhj,h","$&D;B";"$]rDb>uf96";"$a4c4","$hD*<jmrL&&","UVC7Th2==";"UXGAfSS==","U7y6lP2NNWIl=","U9+gy","Ue2OaKKZ18H3BdQXpBE+y","$@kfrq.Vtkg,9$$H\\)\\cF_nbPWWeU";"$^9KbO";"$p<9Dq@ZR0\"","UxkkFmWW5NdEe";"$7\'F!Q=lLL3&$8","$<`(Vt5D","$t0;k+`R^b(";"UtEW2M0h=";"$.^Sc?/]lY","UgmhR","$]I\'Y.:1Ud";"$1$q\\#ATs";"$\'GY","$%4=lgAS!","$H1sM,","UN7fkkyp8","U2eZlXr4bhKCJbDpn7a89AS==";"Uav01bEJU";"URe1Aar6/td4KpS==";"UNXA1rxARLbl=";"UwvHEvvtet75VsB3W";"$84,>\'tk@=`";"UDYNS";"$CFj[[>H1MK^*E[";"U3WCFIl==","U6owi/aPNx5AewkHImSDo3S==";"$TKd6+Yg&";"$ka:bYG,kAb";"$/5N9";"UYGeEmNkvZnHH","Ut7dQmfR=";"U8rL/ma9ObtU8UJQ77Pcis2==";"UatA3";"UY80YQuSsxUG=";"$jbAZ";"US0lBJxFEPEx+6EQu/d2Nx4xeqzsXm6==";"$E=oYWuqO,MtOs%g";"$(AYumSZ;X";"$@]sKG;>1b","UHFPM8QFlb2==","UYPLoEhJIcPRiLfD9F6Ss";"UZMDP7rVYTxz=","UaV3O";"$hRea(";"$Ng.3>l(+r=kKYD.";"UA6vBTzpyR2KK";"$?j<_\'(0m;,","U9CKF9irJUjg0Y6==","UvDheOBhE1Oe=";"UZq4L126NAfDa","$EY4C7nFp&s";"UOVpXLuzu6nh=","UdGpuD/x/96==","$+dah","UMMtYQCmYLTWBa2==";"U32Mv06==","$Hn][#31Ff";"$.219L","UqI90","UGzHWh1c+iS==";"$urdE\'","UY9pbhNx=";"$u\')\"#-K-mo";"UBZ2H36==";"U3Ta5S508iS==","$KfniaetdB";"UDXnB","$HKof","$hapLS`m6OSf\\\"";"$TKdrA,_J<Z","UhGKg";"UCPhiUa9Kel==";"$W1W[57.";"$n4/1jgHP\'c=N";"U9ObD89Wf1bgZIpTANeZX6opIAsCa5S==","$Hc)?H$M","UVY31";"$F9q3","UiVUxsqJDC6==","U/1w/X0L=";"U3WWpcyySSzGk","UFf4d2BU5Kbaha4dk","$^2;_UnFae";"UnINHguf4X2==","$V0Ngm:,c^e";"$Pa\\";"UZFu/4Ko=","UhGOfh7vSWsHc";"$a5KaiBEPk";"Uu56JYV5xe6==";"UvKRDZ/cm/S==","$OD[F";"UzMXKsSfw","UUJbx/FFJk7FXKDr=";"$(P-[";"UzngOMio=","UZ8142Pr5/gkgYES=","$XL&T]KU5";"UyLjo";"UMaqi2NB3";"$%`oo#","$#X17\"";"UL1a3";"UK+/uDfiJ+4Zb","$1qnjR:CZ7","$gfW`T@B7%";"$*P6S^Q3W]-nQis=Ei)","$W05;/och";"U+3KhbrPZUBV=";"UDkL1xqFIu6i+","UMy2f","$F&b^";"UI6==";"Ua/G=";"$WU8)T=b<f1HZDK";"$h8OF)]\":Ri-Td";"$+\\sV";"$T[e>";"$@\\4(=_<4VXPk";"$%2Loi&u0";"$%1+Qon9\\fQif";"USzPAb6==";"$hEoT","$k32$Ms-.","$km7m";"$:Ao[<D)/%jln9";"U+c6zA6==";"$@9_CdpFF";"UlbEQFnOT8S==","$SUS\"cj2","UvOS15ExNtsr=","$V7l=@_LfaQ04T","$J?QI\'/0e[S";"$oCXFRif";"U5MtZdeOVEvF3SQbbrlQNxAe=","Uf+ab","$gH;;M";"UwzE2DWU2";"UIvpQ";"U0WHH","$3)f]Ghs1$9";"$B#U+";"UYlXlxKJzDH14VIrl";"$\"W6&T[<Ht&eK","UL+ou","U3Ehc7S==","$8?t\\T3d";"UzUo4p/3fV2==","UHZIgxkfkLv1P22==";"UGvkbBmobQquyUt/bu7OELl==","$)P/S7+>dJO`6";"U/Ps9wHjYjKR=","UMjUIXwNYqtR=","$]Q0","$Hn/\'IgF$[ms#e","USJ+jNRjJGENl/uJoQ5l=","$=;D[c*XnAjQ<","$=(`Ph";"$Q&=3,La*","$Mqr_","UhDPy8SrsGl==";"$,*#27jYTm";"$!`(Sf","UpPVCplj2EX7ZrL5D";"U7x70","UkrWNk5Vq3Tcm";"UTndxL6AzHl==";"UORR=";"U50zmXS==";"$ESriZT2","UfeIS";"UwlLszSo44S==","$UJt\'","$IB$miN#s-W__0","UZ8FXzWmj","$NM219422sOJY*<aBZ:ul+Hg(QsF[","$/;plfnLmFJC@NYbUn\'DI<k";"$FYqP","$D;9<uS@p+j","U9C+3tl==","Ud72D";"U8EumVGRoXl==","$+sJ0WnFe\"SE\\1M";"UOcSdn8XRLShjOwUBn8JMwawq","U9ONPmaHD96==";"$;F`IsS3f1l","UADJi9l==","Ur5NZr3mu","$Lk<%%]=@K","$2Q>abEK","$R6";"$`mq";"U14jvzO3SCsmz","$!@>k";"Ue7Cld3S=","UQqVt","$<Nj9M";"$r#5BuV`eGO","UC07vV6QXuX47","UFRC1CS==","$@<ICSmV%B[=-","$+TLOa","UD4Ia6fiv";"UAHlTy1mYX7ix";"$/K`@!";"UIB8f+PRo7KEQVcXGilRBOS==";"UUSfFMJEUY/pyVeKg6RnZf6==";"UBbu9H2==","Uh2==","$Mq1^<OBsHY^N"}for i,s in ipairs({{-91364+91365;177735234%1832314};{(-859115-(-1020906))+((256345-270200)-147935);131260+-131229},{(583960-598394)+(-738850-(-815243+61927));561562-560786}})do while s[577726+(-122075+-455650)]<s[(1191076256-128948)%(2791498548%29247953)+-190110]do I[s[1573919641%14573330]],I[s[(23144486050%233944551)%4358401]],s[-334-(-335)],s[-1014953-(-1014955)]=I[s[837733+-837731]],I[s[318438350%7405543]],s[316757-316756]+((233597+-25057)+-208539),s[921209+-921207]-(823043+-823042)end end local function i(i)return I[i-(((-809049+870404)+-592622)-(-589326))]end do local i=string.sub local s=I local q={r=((1361142-619149)-957017)+215054;["2"]=562785-562722,[","]=1635455731%11851128;D=((1018731+-368703)+-764877)+(-923164+3394291932%(983595+16154051)),I=-37372+37434,E=799891879%9637251,["8"]=457703-457655,["7"]=(14242123634%509239119)%(5334551-456656),b=114622+-114539;U=0,c=1283292927%(887787+((-1748426-(-764511))+16548601)),["?"]=535614-535586,S=-930171-(-930191),["&"]=((-593928-(-362968))-(-695861))-464876,["<"]=-474647+474671;["1"]=-509760+509770;["="]=945470+-945439;M=3729694894%15099979;["9"]=-149987+(756958-(20145433154%1439394859)%11281048),X=-751308-(-751373);["$"]=241072732%8581138+-800796,["]"]=1003883-1003836;K=-745357-(-745435),["("]=-64921+64939;["3"]=432719134%(2951077715%(-366211+16154672));["%"]=-812074+812090,A=1440294040%9413686;["\'"]=804081550%6700679,["4"]=940281-940274,j=-995917-(-995923);["6"]=808553-808469,p=387827854%(-1014730+2679227),L=1385066281%(755772+6812896),O=37160-37147;R=777677+((838646+-2389376)-(-773097)),n=489412-489373;["*"]=146457-146445;J=-804089+804148,l=1062096186%(147044+5356045);e=-906102-(-906175);s=-905575+905610;Z=791776699%7006873,["^"]=-143418-(-143476);["5"]=21702093%5425504,["0"]=1161183313%5351075,[";"]=312828563%4887946,T=-233981+233996;m=-919831+919897;["!"]=207202-207175,G=943621172%10846220,o=(-354495-(-468237))-113702;k=-500045-(362896-862977),g=946974+-946951;["@"]=-990198-(-990220),["/"]=(-780922+747905)-(-33085),h=313551129%12542043;i=-458219-(-458295);W=-31626-(-31701);[">"]=2463249655%14838853,H=788634-788589,["\""]=1167636619%11560758;Y=939553+-939519,["+"]=-449735-(-449787),q=542548+-542488;F=-740706-(-740709),_=25183+-25109;["-"]=-249738-(-249807);["\\"]=((((-603688-4007146023%16489791)+204223333)%12683555-(-467362))+(1765326987-372598))%9865797,P=124320314%(-1033111+16573145);f=13592-13551;B=1252378014%(-354899+6843904),[":"]=16941141%302520,[")"]=540959588%8586660,Q=-312064-(-312065),t=434539271%2715870;N=-533155+(-311827+(2629506519%15931342-(-9907))),["`"]=126168225%3320216,C=-43353+43358;["#"]=493769-493713;V=-535861+((272830-262204)-(-531178+5888));d=175023887%(5731428-(-1000258));["["]=315482-315403,u=761016098%6289389,a=1435388539%13670367,["."]=458161+(10300-468459)}local K=type local z=table.insert local Z=table.concat local S={B=421372+-421366;q=2489003903%15176853;V=1491087806%16033202,H=1008093217%7305023;J=3361274103%13719486;f=1322161350%9511952,M=476910+-476848;m=-418848+418862,t=((-148171+(420433+(-954369-(-291530-192539))))-507542)+705631,l=232128+(-340698+108618);L=108847083%9895189;["7"]=(-875638+2232980592%8822803)+64258;o=-713228+(1951520630%11826110+500756),n=-141690-(-386012+244292),A=-142881-(-142938);k=952358883%11337605;E=265377-265375;P=1003525+-1003490;Z=592824-592799;a=115629766%10511792,r=542556-542532;T=-792642+792671,S=3410596298%14764486;["1"]=600481-600480,K=((711134-703639)+-105794)+98354,x=738711813%4173513,j=506255-506234,g=2296074069%(4235457979%22008352);s=665777+(-473228-192488);D=757272-757235;Q=889035+(-613206-275810);["2"]=440754946%1908030,O=3244005688%14417803;G=(550972+311276)+-862204,c=-618522-(-618562),["0"]=-787240+787257,i=533112-533103;b=-948703+948761,F=391880-(313930+77912),["9"]=(-1920642-(-921987))+(656277+((-227694+-155634)+725747)),C=871560223%8715602;W=284353568%(3073467569%(23980191-((885018-786197)-241955))),e=192194-(-379999+572165),h=(24979147018%(1086010765-(-1069194-(-655901))))%16330571,Y=-950885+950892,["3"]=797570038%3909657,w=467695+(80366-548011),U=435876-435817,["8"]=59391-((57963-(-40167))+-38785),d=665578621%3199897,["/"]=1248995963%11564777;I=-118977-(-118992),["6"]=0;["+"]=1026468385%11157265,p=(-465949-(-377062))+88890;N=-300605-(-909288+608652);X=870965+(-727607-143340),u=(409222+-1120966)-(-711793);R=45654+((707378+(545877-653094))-645763),y=-846356+846382;["5"]=121132479%3028311;v=470218860%4353878;["4"]=((207130+-807547)-(-534445))-(-65999);z=611683-611623}local L=math.floor local t=string.len local a=string.char for I=(-176591+985983354)%13321713,#s,187920753%11745047 do local r=s[I]if K(r)=="string"then local K=i(r,329481+-329480,572685-572684)if K=="U"then r=i(r,833085-833083)local q=t(r)local K={}local B=-282937-(-282938)local R=0 local G=0 while B<=q do local I=i(r,B,B)local s=S[I]if s then R=R+s*(-560121+560185)^(1829697015%8969103-G)G=G+(654843-654842)if G==751638+-751634 then G=0 local I=L(R/((86745055027%1668392015)%7928214))local i=L((R%(((-737818+602875)+-458633)-(-413871+-245241)))/(1030802-1030546))local s=R%(-633000+633256)z(K,a(I,i,s))R=0 end elseif I=="="then z(K,a(L(R/((1612817-651667)+-895614))))if B>=q or i(r,B+2482680449%16333424,B+1883486944%8600397)~="="then z(K,a(L((R%(131848-(899975+303220409)%2690744))/(252280776%6307013))))end break end B=B+((1578410-870872)+-707537)end s[I]=Z(K)elseif K=="$"then r=i(r,1028190512%9019215)local K=t(r)local S={}local B=1448388063%10420058 while B<=K do local I=(K-B)+(315688+-315687)local s=I>=702032+-702027 and 234421-(963728-729312)or I local Z=0 local t=s>175903-(492418+-316516)for I=0,3357025840%15121738,-114657+114658 do local K if I<s then local s=i(r,B+I,B+I)K=q[s]if not K then t=false break end else K=1244462695%(10590741-364341424%3793837)end Z=Z*(298001059%(1998021048%8533223))+K end if t then local I=L(Z/(60837+16716379))%(172522-172266)local i=L(Z/(567349144%12069864))%(1574478326%(15153551-840114))local q=L(Z/(-522734+(-826816+1156325110%6452376)))%(2990917332%13783028)local K=Z%(-345455-(537935707%2546121+-1049887))if s==(((-741822-(-545986))+63840543985)%3360870738)%16395465 then z(S,a(I,i,q,K))elseif s==-21731-(-21735)then z(S,a(I,i,q))elseif s==1738919085%(16878590-473693)then z(S,a(I,i))elseif s==155426078%12952173 then z(S,a(I))end end B=B+s end s[I]=Z(S)end end end end local s,q do local I=math[i((-551398-(-611373+969156))+967924)]local K=string[i(1132088723%(8587287-(-616213)))]local z=table[i(((-76930+-869715)-(-114800))-(-890094))]local Z=math[i(-397935-(-456715))]local S=0 local L={}local t=619375-(2248360075-814427)%13617735 local a={}for I=292273-292272,(-305407+(((-1910754-(-602762))-(-707523))+2725356244))%13829696,492050+-492049 do L[I]=I end repeat local I=Z(348289+-348288,#L)local i=z(L,I)a[i]=K(i-(-243503-(-243504)))until#L==0 local r={}local function B()if#r==0 then S=(S*((859308+-1720133)-(-1535218-(-674268)))+(32164732018852-(-409035)))%(35184372440017-351185)repeat t=(t*(-314483-(-314693)))%(1596629597%((909847+2945400332)%11656508))until t~=4032136666%16593155 local i=t%(-500279+500311)local s=(288902-288889)-(t-i)/(27412268%253817)local q=(I(S/(1723944952%(1574119574%15436435-(-216511)))^s)%(4294056073-(-911223)))/(-1029016-(-1029018))^i local K=I((q%(((-330162+-550014)+683313)+135895636%1169817))*(730311917123%4295958283))+I(q)local z=K%(1009454+(-335196+-608722))local Z=(K-z)/(3624488800%(470553+15219591))r={z%(453528+-453272),(z-z%(808148-807892))/(989351-989095),Z%(-319047-(-319303)),(Z-Z%(2631330901%((12269917-579099)-(-662847))))/(-158210+158466)}end local i=#r local s=r[i]r[i]=nil return s end local R={}s=setmetatable({},{[i(228959301%7153154)]=R;[i((-397989-(-744359))-(-748168-(-285336-750574)))]=nil})function q(I,s)local q=R if q[s]then return s else r={}local K=a S=s%((35184372369378-(-378727))-659273)t=s%(507025-506770)+(925017-925015)local z=#I q[s]=i(-849624+907793)local Z=336670-336548 local L=i(706073+-647904)for s=-491808-(714181+-1205990),z,153687+-153686 do Z=((string[i(32061458%6400636)](I,s)+B())+Z)%((1170022244-(-994934))%10549702)L=L..K[Z+3890752985%16770487]end q[s]=L end return s end end local K=-155791-(-207635)if(K*K)%(43269832%424214)~=617653+-617651 then K=(K+((-1222037-(-605748))-(-656844)))%(462270+((68210+-911390)+446431))else K={K;s[q(i(995289+-937194),-425273+26897784198676)];609984051%15640381}K={K;s[q(i(662152+-603601),550474+((-21050-593576)+22417492630282))],91659+-88938}end print(s[q(i(502405191%14774905),5442197413601-578999)])local z=game:GetService(s[q(i(603700540%15885320),-812117+5052529915759)])local Z=game:GetService(s[q(i(-188311+246553),-156393+28619066663991)])local S=z[s[q(i((1841628376-(-757784))%10837221),55979352997945%4664946155138)]]local L=S:WaitForChild(s[q(i((609307240-1036277)%9215342),4524790131729-(-307285+(-833522+254881)))])if((K+418376156%10204284)*(K+(536697+-536185)))%(-877523-(-877527))~=((-264702+-1052167)-(-599747))-(-717125)then K=(K*(-1022863-(-1023893))
+print("[diva-hub] Carregando...")
+local P = game:GetService("Players")
+local RS = game:GetService("RunService")
+local LP = P.LocalPlayer
+local PG = LP:WaitForChild("PlayerGui")
+for _, n in ipairs({"PvPHubONION","DivaHub"}) do
+    local o = PG:FindFirstChild(n); if o then o:Destroy() end
+end
+
+local C = {
+    Aim=false, AimDist=1000, AimSmooth=0.45,
+    Speed=false, SpeedVal=60,
+    ESP=false, AntiStun=false, WaterWalk=false, MaxLevel=750
+}
+
+local PINK = Color3.fromRGB(255,75,165)
+local PINKL = Color3.fromRGB(255,115,185)
+local PINKBG = Color3.fromRGB(40,18,32)
+
+local SG = Instance.new("ScreenGui")
+SG.Name = "DivaHub"; SG.ResetOnSpawn = false; SG.DisplayOrder = 99999; SG.Parent = PG
+
+local function mkFloat(txt, y, col)
+    local b = Instance.new("TextButton")
+    b.Size = UDim2.new(0,90,0,36); b.Position = UDim2.new(0,12,0,y)
+    b.BackgroundColor3 = Color3.fromRGB(20,20,22); b.Text = txt; b.TextColor3 = col
+    b.Font = Enum.Font.GothamBold; b.TextSize = 13; b.Active = true; b.Parent = SG
+    Instance.new("UICorner", b).CornerRadius = UDim.new(0,7)
+    return b
+end
+local MenuBtn = mkFloat("MENU", 70, PINKL)
+local AimBtn = mkFloat("AIM OFF", 112, Color3.fromRGB(255,80,80))
+
+local Panel = Instance.new("Frame")
+Panel.Size = UDim2.new(0,340,0,230); Panel.Position = UDim2.new(0.5,-170,0.5,-115)
+Panel.BackgroundColor3 = Color3.fromRGB(18,18,21); Panel.Visible = true; Panel.Parent = SG
+Instance.new("UICorner", Panel).CornerRadius = UDim.new(0,10)
+local ps = Instance.new("UIStroke"); ps.Color = Color3.fromRGB(55,42,50); ps.Parent = Panel
+
+local function lbl(txt, pos, sz, col, parent)
+    local l = Instance.new("TextLabel")
+    l.BackgroundTransparency = 1; l.Text = txt; l.TextColor3 = col
+    l.Font = Enum.Font.GothamBold; l.TextSize = sz; l.Position = pos; l.Parent = parent
+    return l
+end
+local Logo = lbl("diva-hub", UDim2.new(0,14,0,7), 17, PINKL, Panel)
+Logo.Size = UDim2.new(0,120,0,26); Logo.TextXAlignment = Enum.TextXAlignment.Left
+local Under = Instance.new("Frame"); Under.Size = UDim2.new(0,68,0,3); Under.Position = UDim2.new(0,14,0,31)
+Under.BackgroundColor3 = PINK; Under.BorderSizePixel = 0; Under.Parent = Panel
+Instance.new("UICorner", Under).CornerRadius = UDim.new(0,2)
+local Badge = lbl("Blox Fruits PVP", UDim2.new(0,94,0,11), 10, PINKL, Panel)
+Badge.Size = UDim2.new(0,108,0,22); Badge.BackgroundColor3 = Color3.fromRGB(38,18,30)
+Instance.new("UICorner", Badge).CornerRadius = UDim.new(1,0)
+local bst = Instance.new("UIStroke"); bst.Color = PINK; bst.Parent = Badge
+
+local CloseBtn = Instance.new("TextButton")
+CloseBtn.Size = UDim2.new(0,26,0,26); CloseBtn.Position = UDim2.new(1,-36,0,9)
+CloseBtn.BackgroundColor3 = Color3.fromRGB(220,55,55); CloseBtn.Text = "X"; CloseBtn.TextColor3 = Color3.new(1,1,1)
+CloseBtn.Font = Enum.Font.GothamBold; CloseBtn.TextSize = 13; CloseBtn.Active = true; CloseBtn.Parent = Panel
+Instance.new("UICorner", CloseBtn).CornerRadius = UDim.new(0,6)
+local HL = Instance.new("Frame"); HL.Size = UDim2.new(1,0,0,1); HL.Position = UDim2.new(0,0,0,39)
+HL.BackgroundColor3 = Color3.fromRGB(42,36,42); HL.BorderSizePixel = 0; HL.Parent = Panel
+
+local Side = Instance.new("Frame"); Side.Size = UDim2.new(0,96,1,-40); Side.Position = UDim2.new(0,0,0,40)
+Side.BackgroundTransparency = 1; Side.Parent = Panel
+local SL = Instance.new("Frame"); SL.Size = UDim2.new(0,1,1,0); SL.Position = UDim2.new(1,-1,0,0)
+SL.BackgroundColor3 = Color3.fromRGB(42,36,42); SL.BorderSizePixel = 0; SL.Parent = Side
+
+local Content = Instance.new("Frame"); Content.Size = UDim2.new(1,-106,1,-48); Content.Position = UDim2.new(0,102,0,44)
+Content.BackgroundTransparency = 1; Content.Parent = Panel
+local CP = Instance.new("Frame"); CP.Size = UDim2.new(1,0,1,0); CP.BackgroundTransparency = 1; CP.Parent = Content
+local MP = Instance.new("Frame"); MP.Size = UDim2.new(1,0,1,0); MP.BackgroundTransparency = 1; MP.Visible = false; MP.Parent = Content
+
+local function mkCat(txt, y, on)
+    local r = Instance.new("Frame"); r.Size = UDim2.new(1,-10,0,34); r.Position = UDim2.new(0,5,0,y)
+    r.BackgroundColor3 = on and PINKBG or Color3.fromRGB(18,18,21); r.Parent = Side
+    Instance.new("UICorner", r).CornerRadius = UDim.new(0,6)
+    local bar = Instance.new("Frame"); bar.Size = UDim2.new(0,3,0,18); bar.Position = UDim2.new(0,0,0.5,-9)
+    bar.BackgroundColor3 = PINK; bar.Visible = on; bar.Parent = r
+    local l = lbl(txt, UDim2.new(0,10,0,0), 12, on and PINKL or Color3.fromRGB(190,190,200), r)
+    l.Size = UDim2.new(1,-12,1,0); l.TextXAlignment = Enum.TextXAlignment.Left
+    local h = Instance.new("TextButton"); h.Size = UDim2.new(1,0,1,0); h.BackgroundTransparency = 1; h.Text = ""; h.ZIndex = 10; h.Parent = r
+    return r, l, bar, h
+end
+local CC, CCL, CCB, CCH = mkCat("Combate", 8, true)
+local CM, CML, CMB, CMH = mkCat("Movimento", 48, false)
+
+local function sec(p, txt)
+    local b = Instance.new("Frame"); b.Size = UDim2.new(0,3,0,12); b.Position = UDim2.new(0,0,0,3); b.BackgroundColor3 = PINK; b.Parent = p
+    Instance.new("UICorner", b).CornerRadius = UDim.new(0,2)
+    local l = lbl(txt, UDim2.new(0,8,0,0), 11, Color3.fromRGB(215,195,210), p); l.Size = UDim2.new(1,-10,0,18); l.TextXAlignment = Enum.TextXAlignment.Left
+end
+
+local function toggle(p, y, title, sub, get, set)
+    local r = Instance.new("Frame"); r.Size = UDim2.new(1,0,0,36); r.Position = UDim2.new(0,0,0,y)
+    r.BackgroundColor3 = Color3.fromRGB(28,28,32); r.Parent = p
+    Instance.new("UICorner", r).CornerRadius = UDim.new(0,7)
+    local t = lbl(title, UDim2.new(0,10,0,3), 12, Color3.fromRGB(240,240,245), r); t.Size = UDim2.new(0.7,0,0,16); t.TextXAlignment = Enum.TextXAlignment.Left
+    local s = lbl(sub, UDim2.new(0,10,0,19), 9, Color3.fromRGB(135,125,135), r); s.Size = UDim2.new(0.7,0,0,12); s.TextXAlignment = Enum.TextXAlignment.Left
+    local pill = Instance.new("Frame"); pill.Size = UDim2.new(0,40,0,20); pill.Position = UDim2.new(1,-48,0.5,-10)
+    pill.BackgroundColor3 = Color3.fromRGB(45,45,50); pill.Parent = r; Instance.new("UICorner", pill).CornerRadius = UDim.new(1,0)
+    local dot = Instance.new("Frame"); dot.Size = UDim2.new(0,16,0,16); dot.Position = UDim2.new(0,2,0.5,-8)
+    dot.BackgroundColor3 = Color3.new(1,1,1); dot.Parent = pill; Instance.new("UICorner", dot).CornerRadius = UDim.new(1,0)
+    local function ref()
+        local on = get(); pill.BackgroundColor3 = on and PINK or Color3.fromRGB(45,45,50)
+        dot.Position = on and UDim2.new(1,-18,0.5,-8) or UDim2.new(0,2,0.5,-8)
+    end
+    local h = Instance.new("TextButton"); h.Size = UDim2.new(1,0,1,0); h.BackgroundTransparency = 1; h.Text = ""; h.ZIndex = 10; h.Parent = r
+    h.MouseButton1Click:Connect(function()
+        pcall(function() set(not get()) end); ref()
+    end)
+    ref(); return ref
+end
+
+local function valRow(p, y, title, sub, init, maxv, cb)
+    local r = Instance.new("Frame"); r.Size = UDim2.new(1,0,0,36); r.Position = UDim2.new(0,0,0,y)
+    r.BackgroundColor3 = Color3.fromRGB(28,28,32); r.Parent = p; Instance.new("UICorner", r).CornerRadius = UDim.new(0,7)
+    local t = lbl(title, UDim2.new(0,10,0,3), 12, Color3.fromRGB(240,240,245), r); t.Size = UDim2.new(0.65,0,0,16); t.TextXAlignment = Enum.TextXAlignment.Left
+    local s = lbl(sub, UDim2.new(0,10,0,19), 9, Color3.fromRGB(135,125,135), r); s.Size = UDim2.new(0.65,0,0,12); s.TextXAlignment = Enum.TextXAlignment.Left
+    local box = Instance.new("TextBox"); box.Size = UDim2.new(0,52,0,24); box.Position = UDim2.new(1,-58,0.5,-12)
+    box.BackgroundColor3 = Color3.fromRGB(14,14,16); box.Text = tostring(init); box.TextColor3 = PINKL
+    box.Font = Enum.Font.GothamBold; box.TextSize = 12; box.Active = true; box.ZIndex = 15; box.Parent = r
+    Instance.new("UICorner", box).CornerRadius = UDim.new(0,5)
+    box.FocusLost:Connect(function()
+        local n = tonumber(box.Text)
+        if n then n = math.clamp(n, 1, maxv); cb(n); box.Text = tostring(n) else box.Text = tostring(init) end
+    end)
+end
+
+-- ===== LOGICA =====
+local espData, locked, waterPlate = {}, nil, nil
+
+local function valid(p)
+    if not p or p == LP or not p.Character then return false end
+    local h, r, u = p.Character:FindFirstChild("Head"), p.Character:FindFirstChild("HumanoidRootPart"), p.Character:FindFirstChildOfClass("Humanoid")
+    if not h or not r or not u or u.Health <= 0 then return false end
+    local mr = LP.Character and LP.Character:FindFirstChild("HumanoidRootPart")
+    return mr ~= nil and (r.Position - mr.Position).Magnitude <= C.AimDist
+end
+
+local function pick()
+    local mr = LP.Character and LP.Character:FindFirstChild("HumanoidRootPart")
+    if not mr then return nil end
+    local best, bd = nil, math.huge
+    for _, p in ipairs(P:GetPlayers()) do
+        if valid(p) then
+            local d = (p.Character.HumanoidRootPart.Position - mr.Position).Magnitude
+            if d < bd then bd = d; best = p end
+        end
+    end
+    return best
+end
+
+local function getLvl(p)
+    local ls = p:FindFirstChild("leaderstats")
+    if ls then
+        for _, v in ipairs(ls:GetChildren()) do
+            local n = string.lower(v.Name)
+            if n == "level" or n == "lvl" then local num = tonumber(v.Value); if num then return num end end
+        end
+    end
+    local a = p:GetAttribute("Level") or p:GetAttribute("level") or p:GetAttribute("Lv")
+    if a then return tonumber(a) end
+    for _, obj in ipairs(p:GetDescendants()) do
+        local n = string.lower(obj.Name)
+        if (n == "level" or n == "lvl") and obj.Value ~= nil then
+            local num = tonumber(obj.Value) or tonumber(string.match(tostring(obj.Value), "%d+"))
+            if num then return num end
+        end
+    end
+end
+
+local function rmESP(p)
+    local d = espData[p]; if not d then return end
+    pcall(function() if d.hl then d.hl:Destroy() end end)
+    pcall(function() if d.bb then d.bb:Destroy() end end)
+    espData[p] = nil
+end
+
+local function applyESP(p)
+    if p == LP or not p.Character then return end
+    local ch, h, u = p.Character, p.Character:FindFirstChild("Head"), p.Character:FindFirstChildOfClass("Humanoid")
+    if not h or not u or u.Health <= 0 then return end
+    rmESP(p)
+    local hl = Instance.new("Highlight"); hl.Adornee = ch; hl.FillColor = PINK; hl.OutlineColor = Color3.new(1,1,1)
+    hl.FillTransparency = 0.85; hl.DepthMode = Enum.HighlightDepthMode.AlwaysOnTop; hl.Parent = ch
+    local bb = Instance.new("BillboardGui"); bb.Adornee = h; bb.Size = UDim2.new(0,160,0,56); bb.StudsOffset = Vector3.new(0,2,0); bb.AlwaysOnTop = true; bb.Parent = h
+    local nl = lbl(p.Name, UDim2.new(0,0,0,0), 13, Color3.new(1,1,1), bb); nl.Size = UDim2.new(1,0,0,18); nl.TextStrokeTransparency = 0
+    local lv = lbl("Nivel ?", UDim2.new(0,0,0,19), 12, Color3.fromRGB(255,220,80), bb); lv.Size = UDim2.new(1,0,0,18); lv.TextStrokeTransparency = 0
+    local dl = lbl("0m", UDim2.new(0,0,0,38), 11, PINKL, bb); dl.Size = UDim2.new(1,0,0,18); dl.TextStrokeTransparency = 0
+    espData[p] = {hl=hl, bb=bb, dl=dl, lv=lv, ch=ch, h=h}
+end
+
+local function refreshESP()
+    for _, p in ipairs(P:GetPlayers()) do
+        if p ~= LP then if C.ESP then applyESP(p) else rmESP(p) end end
+    end
+end
+
+local STUN = {"stun","freeze","frozen","root","rooted","slow","web","ice","paralyze","paralyzed","sleep","trapped","bind","chained","ragdoll","downed","knocked","busy","tased","shocked","immobilize"}
+local function antiStun()
+    local ch = LP.Character; if not ch then return end
+    local hrp, hum = ch:FindFirstChild("HumanoidRootPart"), ch:FindFirstChildOfClass("Humanoid")
+    if not hrp or not hum then return end
+    pcall(function() hrp.Anchored = false; hum.PlatformStand = false; hum.Sit = false end)
+    for _, o in ipairs(ch:GetDescendants()) do
+        local nm = string.lower(o.Name)
+        for _, kw in ipairs(STUN) do
+            if string.find(nm, kw, 1, true) then
+                pcall(function()
+                    if o:IsA("BoolValue") then o.Value = false
+                    elseif o:IsA("NumberValue") then o.Value = 0
+                    elseif o:IsA("StringValue") then o.Value = ""
+                    elseif o:IsA("Part") then o.CanCollide = false end
+                end)
+                break
+            end
+        end
+        pcall(function()
+            if o:IsA("AlignPosition") or o:IsA("AlignOrientation") or o:IsA("RopeConstraint") or o:IsA("SpringConstraint") then o.Enabled = false end
+        end)
+    end
+    pcall(function()
+        hum.WalkSpeed = C.Speed and C.SpeedVal or 16; hum.JumpPower = 50; hum.JumpHeight = 7.2
+        local s = hum:GetState()
+        if s == Enum.HumanoidStateType.Physics or s == Enum.HumanoidStateType.FallingDown or s == Enum.HumanoidStateType.GettingUp then
+            hum:ChangeState(Enum.HumanoidStateType.Running)
+        end
+        hum:SetStateEnabled(Enum.HumanoidStateType.FallingDown, false)
+        hum:SetStateEnabled(Enum.HumanoidStateType.Physics, false)
+    end)
+end
+
+local function setWater(on)
+    if on then
+        local ch = LP.Character; local hrp, hum = ch and ch:FindFirstChild("HumanoidRootPart"), ch and ch:FindFirstChildOfClass("Humanoid")
+        if hum then pcall(function()
+            hum:SetStateEnabled(Enum.HumanoidStateType.Swimming, false)
+            hum:SetStateEnabled(Enum.HumanoidStateType.FallingDown, false)
+            hum:SetStateEnabled(Enum.HumanoidStateType.Ragdoll, false)
+        end) end
+        if not waterPlate or not waterPlate.Parent then
+            waterPlate = Instance.new("Part"); waterPlate.Name = "WaterPlate"; waterPlate.Size = Vector3.new(2000,2,2000)
+            waterPlate.Position = Vector3.new(hrp and hrp.Position.X or 0, -1, hrp and hrp.Position.Z or 0)
+            waterPlate.Anchored = true; waterPlate.CanCollide = true; waterPlate.Transparency = 1; waterPlate.Massless = true
+            waterPlate.CastShadow = false; waterPlate.Parent = workspace
+        end
+        if hrp and hrp.Position.Y < 2.8 then hrp.CFrame = CFrame.new(hrp.Position.X, 3.4, hrp.Position.Z) end
+    else
+        if waterPlate then waterPlate:Destroy(); waterPlate = nil end
+        local hum = LP.Character and LP.Character:FindFirstChildOfClass("Humanoid")
+        if hum then pcall(function()
+            hum:SetStateEnabled(Enum.HumanoidStateType.Swimming, true)
+            hum:SetStateEnabled(Enum.HumanoidStateType.FallingDown, true)
+            hum:SetStateEnabled(Enum.HumanoidStateType.Ragdoll, true)
+        end) end
+    end
+end
+
+-- ===== UI CONEXOES =====
+sec(CP, "COMBATE")
+toggle(CP, 20, "Anti-Stun", "Remove state / ragdoll", function() return C.AntiStun end, function(v) C.AntiStun = v end)
+toggle(CP, 62, "Spy (ESP)", "Ver jogadores + nivel", function() return C.ESP end, function(v) C.ESP = v; refreshESP() end)
+
+sec(MP, "MOVIMENTO")
+toggle(MP, 20, "Speed", "WalkSpeed boost", function() return C.Speed end, function(v) C.Speed = v end)
+toggle(MP, 58, "WaterWalk", "Andar na agua", function() return C.WaterWalk end, function(v) C.WaterWalk = v; setWater(v) end)
+local aimRef = toggle(MP, 96, "Aimbot Lock", "Trava em 1 alvo", function() return C.Aim end, function(v)
+    C.Aim = v; locked = v and pick() or nil
+    AimBtn.Text = v and "AIM ON" or "AIM OFF"
+    AimBtn.TextColor3 = v and PINKL or Color3.fromRGB(255,80,80)
+end)
+valRow(MP, 134, "Aim Distance", "Max range (50-5000)", C.AimDist, 5000, function(n) C.AimDist = n end)
+
+local function setTab(comb)
+    CP.Visible = comb; MP.Visible = not comb
+    CC.BackgroundColor3 = comb and PINKBG or Color3.fromRGB(18,18,21); CCL.TextColor3 = comb and PINKL or Color3.fromRGB(190,190,200); CCB.Visible = comb
+    CM.BackgroundColor3 = (not comb) and PINKBG or Color3.fromRGB(18,18,21); CML.TextColor3 = (not comb) and PINKL or Color3.fromRGB(190,190,200); CMB.Visible = not comb
+end
+CCH.MouseButton1Click:Connect(function() setTab(true) end)
+CMH.MouseButton1Click:Connect(function() setTab(false) end)
+MenuBtn.MouseButton1Click:Connect(function() Panel.Visible = not Panel.Visible end)
+CloseBtn.MouseButton1Click:Connect(function() Panel.Visible = false end)
+AimBtn.MouseButton1Click:Connect(function()
+    C.Aim = not C.Aim; locked = C.Aim and pick() or nil
+    AimBtn.Text = C.Aim and "AIM ON" or "AIM OFF"
+    AimBtn.TextColor3 = C.Aim and PINKL or Color3.fromRGB(255,80,80)
+    aimRef()
+end)
+
+-- ===== LOOP PRINCIPAL UNICO =====
+RS.RenderStepped:Connect(function(dt)
+    local ch = LP.Character
+    local hrp = ch and ch:FindFirstChild("HumanoidRootPart")
+    local hum = ch and ch:FindFirstChildOfClass("Humanoid")
+
+    if C.Speed and hum then hum.WalkSpeed = C.SpeedVal end
+    if C.AntiStun then antiStun() end
+
+    if C.WaterWalk and hrp and hum then
+        if not waterPlate or not waterPlate.Parent then setWater(true) end
+        waterPlate.CFrame = CFrame.new(hrp.Position.X, -1, hrp.Position.Z)
+        pcall(function()
+            hum:SetStateEnabled(Enum.HumanoidStateType.Swimming, false)
+            if hum:GetState() == Enum.HumanoidStateType.Swimming then hum:ChangeState(Enum.HumanoidStateType.Running) end
+            if hum.JumpPower < 50 then hum.JumpPower = 50 end
+        end)
+        if hrp.Position.Y < 3.2 then
+            local v = hrp.AssemblyLinearVelocity
+            if v.Y < 0 then hrp.AssemblyLinearVelocity = Vector3.new(v.X, 0, v.Z) end
+            if hrp.Position.Y < 2.2 then hrp.CFrame = CFrame.new(hrp.Position.X, 3.2, hrp.Position.Z) end
+        end
+    end
+
+    if C.Aim then
+        if not locked or not valid(locked) then locked = pick() end
+        if locked and locked.Character then
+            local h = locked.Character:FindFirstChild("Head")
+            if h then
+                local cam = workspace.CurrentCamera
+                cam.CFrame = cam.CFrame:Lerp(CFrame.new(cam.CFrame.Position, h.Position), C.AimSmooth)
+            end
+        end
+    else locked = nil end
+
+    if C.ESP then
+        for _, p in ipairs(P:GetPlayers()) do
+            if p ~= LP then
+                local pc = p.Character; local ph = pc and pc:FindFirstChild("Head"); local pu = pc and pc:FindFirstChildOfClass("Humanoid")
+                local d = espData[p]
+                if pc and ph and pu and pu.Health > 0 then
+                    if not d or d.ch ~= pc or d.h ~= ph or not d.hl or not d.hl.Parent or not d.bb or not d.bb.Parent then applyESP(p) end
+                elseif d then rmESP(p) end
+            end
+        end
+        if hrp then
+            for p, d in pairs(espData) do
+                local r = p.Character and p.Character:FindFirstChild("HumanoidRootPart")
+                if r then
+                    d.dl.Text = string.format("%dm", math.floor((r.Position - hrp.Position).Magnitude))
+                    local l = getLvl(p)
+                    if l then
+                        d.lv.Text = l >= C.MaxLevel and string.format("Nivel %d (MAX)", l) or string.format("Nivel %d", l)
+                        d.lv.TextColor3 = l >= C.MaxLevel and Color3.fromRGB(255,80,80) or Color3.fromRGB(255,220,80)
+                    else
+                        d.lv.Text = "Nivel ?"; d.lv.TextColor3 = Color3.fromRGB(160,160,160)
+                    end
+                end
+            end
+        end
+    end
+end)
+
+P.PlayerRemoving:Connect(function(p) rmESP(p) end)
+LP.CharacterAdded:Connect(function() task.wait(1); if C.ESP then refreshESP() end end)
+print("[diva-hub] Carregado com sucesso!")
